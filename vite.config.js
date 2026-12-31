@@ -45,7 +45,7 @@ export default defineConfig({
         importScripts: ['/reminder-push.js'],
         cleanupOutdatedCaches: true,
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/api\//, /^\/gongguoge(?:\/|$)/, /^\/zen(?:\/|$)/, /^\/android(?:\/|$)/, /^\/downloads\//],
+        navigateFallbackDenylist: [/^\/shiyang(?:\/|$)/, /^\/api\//, /^\/gongguoge(?:\/|$)/, /^\/zen(?:\/|$)/, /^\/android(?:\/|$)/, /^\/downloads\//],
         globIgnores: ['**/zen/assets/music-web/**', '**/android/version.json', '**/downloads/**'],
         globPatterns: ['**/*.{js,css,html,png,jpg,jpeg,svg,json,webmanifest}'],
       },
